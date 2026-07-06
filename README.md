@@ -16,6 +16,9 @@ schematic?
 assembled product   
 can we put in a video...    
 
+## Demo Video
+[Demo video](./demo.mp4)
+
 # BOM
 |Amount|Part|
 |-----:|:--:|
