@@ -1,26 +1,18 @@
-# Jollynator
-MOTORIZED PROPELLER HAT W/ Speaker, Battery, LEDs and MORE. The silliest project, probably of all time (NOT AT ALL SERIOUS)
-zine
+# Jollipop
+become jolly today! wear a motorized propellor hat and carry a comically oversized lollipop. life is all sunshine and rainbows :) ! 
 
-# User Instruction
-ghghgh  
+![build](assets/BUILD.png)
 
-# Inspiration
-Lowkey i had 5 people tell me to put a motor on it, so i did, as a side project, then 2 of our other projects died so we decided to go all in on this. also joymaxxing is fun.
+## Wiring
+![wiring](assets/WIRING.png)
 
-# Build Process and Thoughts
-🙏 hot glue and dreams
+how it works: the brain of the microcontroller is a XIAO RP2040, and it has three purposes!
+- it controls the DC motor
+- it changes the led strips
+- it plays sound on the speakker
 
-# Diagrams
-schematic?  
-assembled product   
-can we put in a video...    
+the DC motors are powered by a battery connected to a 3-point lever, and because the MCU and other components take less than the battery voltage, we use a buck converter to step down to 5V from the batteries. The XIAO runs code that plays a tune on the speaker with a library, and the led strips also use a library to create a rainbow pattern.
 
-## Demo Video
-<video width="320" height="240" controls>
-  <source src="./demo (1).mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
 
 # BOM
 |Amount|Part|
@@ -29,7 +21,7 @@ can we put in a video...
 |1|Xiao RP2040|
 |1|Buck Converter|
 |~10|Wires|
-|1|Shitty dc motor|
+|1| DC motor|
 |1|Led strip wheel|
 |A lot|Hot glue|
 |4|AA Batteries|
