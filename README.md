@@ -4,7 +4,7 @@ become jolly today! wear a motorized propellor hat and carry a comically oversiz
 ## Poster
 ![poster](assets/POSTER.png)
 
-## Demo Video
+## Demo Video (this is the best video i think ive ever seen)
 https://www.youtube.com/watch?v=aW7lNljLVsI
 
 ![build](assets/BUILD.png)
