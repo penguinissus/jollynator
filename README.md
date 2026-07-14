@@ -1,6 +1,12 @@
 # Jollipop
 become jolly today! wear a motorized propellor hat and carry a comically oversized lollipop. life is all sunshine and rainbows :) ! 
 
+## Poster
+![poster](assets/poster.png)
+
+## Demo Video
+https://www.youtube.com/watch?v=aW7lNljLVsI
+
 ![build](assets/BUILD.png)
 
 ## Wiring
